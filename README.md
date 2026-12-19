@@ -26,7 +26,7 @@ This standalone repository serves two purposes:
 ## Repository Layout
 
 ```text
-Fortress-BBC-Disassembly/
+Fortress_BBC_Disassembly/
 ├── upstream/
 │   └── fortress-disassembly.txt    # Unmodified Level 7 human-authored disassembly
 ├── disassembly/
