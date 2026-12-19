@@ -1,0 +1,445 @@
+{
+  "game_title": "Fortress",
+  "publisher": "PACE Software",
+  "developer": "Amcom (Mat Newman)",
+  "year": 1983,
+  "platform": "BBC Micro Model B",
+  "source_inspiration": "Sega Zaxxon (Arcade, 1982)",
+  "initial_lives": 3,
+  "initial_boss_energy": 4,
+  "game_speed": 2,
+  "extra_life_threshold_points": 10000,
+  "extra_life_once_only": true,
+  "fuel": {
+    "max": 60,
+    "initial": 60,
+    "drain_cooldown_frames": 3,
+    "low_fuel_warning_threshold": 16,
+    "refill_normal": 12,
+    "refill_hard_loop": 11,
+    "crash_threshold": 4,
+    "bar_sections": 14,
+    "bar_pixel_values_2a1a": [
+      "0x1f",
+      "0x3f",
+      "0x7f",
+      "0xff"
+    ]
+  },
+  "player": {
+    "start_x": 21,
+    "start_y": 152,
+    "min_x": 21,
+    "max_x_exclusive": 70,
+    "min_y": 152,
+    "max_y_exclusive": 200,
+    "step_x": 2,
+    "step_y": 3,
+    "shadow_y": 144,
+    "death_explosion_frames": 50
+  },
+  "scoring_bcd": {
+    "rocket": 100,
+    "fuel_tank": 200,
+    "turret": 300,
+    "silo": 300,
+    "fighter": 750,
+    "boss_destroy": 5000
+  },
+  "wall_apertures": {
+    "large_wall": {
+      "z": 41,
+      "min_x": 35,
+      "max_x": 53,
+      "min_y": 48,
+      "max_y": 64
+    },
+    "electric_wall_active": {
+      "z": 41,
+      "min_x": 27,
+      "max_x": 51,
+      "min_y": 32,
+      "max_y": 40
+    },
+    "electric_wall_unused_upper_code_1c77": {
+      "z": 41,
+      "min_x": 27,
+      "max_x": 75,
+      "min_y": 48,
+      "max_y": 64
+    }
+  },
+  "difficulty_scaling": {
+    "level_1": "0x0a00, difficulty = 0",
+    "level_2": "0x0c00, difficulty = 0",
+    "level_3_plus": "Cycles back to level_1_data (0x0a00) then level_2_data with initial_difficulty != 0 (0x0c): fuel refill drops 12 -> 11, faster/more aggressive enemy firing."
+  },
+  "background_wall_parts_tables": {
+    "electric_wall_38b0": [
+      [
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        29,
+        53,
+        33,
+        33,
+        37,
+        41,
+        45,
+        49
+      ],
+      [
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        160,
+        24,
+        24,
+        216,
+        216,
+        216,
+        216,
+        216
+      ],
+      [
+        48,
+        49,
+        49,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      [
+        12,
+        0,
+        14,
+        10,
+        8,
+        6,
+        4,
+        2
+      ],
+      [
+        4,
+        2,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "large_wall_3918": [
+      [
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        29,
+        53,
+        33,
+        33,
+        37,
+        41,
+        45,
+        49
+      ],
+      [
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        160,
+        24,
+        24,
+        216,
+        216,
+        216,
+        216,
+        216
+      ],
+      [
+        48,
+        49,
+        49,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      [
+        12,
+        0,
+        16,
+        10,
+        8,
+        6,
+        4,
+        2
+      ],
+      [
+        4,
+        4,
+        0,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        6,
+        7,
+        0,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "default_high_scores": [
+    {
+      "rank": 1,
+      "score": 10000,
+      "raw_bcd_le": [
+        0,
+        0,
+        1
+      ],
+      "name": "Amcom"
+    },
+    {
+      "rank": 2,
+      "score": 9000,
+      "raw_bcd_le": [
+        0,
+        144,
+        0
+      ],
+      "name": "Mat Newman"
+    },
+    {
+      "rank": 3,
+      "score": 8000,
+      "raw_bcd_le": [
+        0,
+        128,
+        0
+      ],
+      "name": "Amcom"
+    },
+    {
+      "rank": 4,
+      "score": 7000,
+      "raw_bcd_le": [
+        0,
+        112,
+        0
+      ],
+      "name": "Mat Newman"
+    },
+    {
+      "rank": 5,
+      "score": 6000,
+      "raw_bcd_le": [
+        0,
+        96,
+        0
+      ],
+      "name": "Amcom"
+    },
+    {
+      "rank": 6,
+      "score": 5000,
+      "raw_bcd_le": [
+        0,
+        80,
+        0
+      ],
+      "name": "Mat Newman"
+    },
+    {
+      "rank": 7,
+      "score": 4000,
+      "raw_bcd_le": [
+        0,
+        64,
+        0
+      ],
+      "name": "Amcom"
+    },
+    {
+      "rank": 8,
+      "score": 3000,
+      "raw_bcd_le": [
+        0,
+        48,
+        0
+      ],
+      "name": "Mat Newman"
+    },
+    {
+      "rank": 9,
+      "score": 2000,
+      "raw_bcd_le": [
+        0,
+        32,
+        0
+      ],
+      "name": "Amcom"
+    },
+    {
+      "rank": 10,
+      "score": 1000,
+      "raw_bcd_le": [
+        0,
+        16,
+        0
+      ],
+      "name": "Mat Newman"
+    }
+  ]
+}

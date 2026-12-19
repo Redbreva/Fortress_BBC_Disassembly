@@ -1,0 +1,5553 @@
+{
+  "record_format": "4 bytes per entry: [d, t, l, fy] \u2014 delta/distance_since_checkpoint, type, param_l, foreground_y",
+  "levels": [
+    {
+      "level": 1,
+      "start_address": "0x0a00",
+      "end_address": "0x0bff",
+      "byte_size": 512,
+      "total_distance": 962,
+      "section_count": 10,
+      "object_counts": {
+        "OBJECT_LARGE_WALL": 1,
+        "OBJECT_FUEL": 25,
+        "OBJECT_SILO": 41,
+        "PANEL_RUN": 9,
+        "OBJECT_TURRET": 27,
+        "OBJECT_SMALL_WALL": 3,
+        "OBJECT_FIGHTER": 8,
+        "OBJECT_ELECTRIC_WALL": 2,
+        "OBJECT_BOSS": 2
+      },
+      "sections": [
+        {
+          "section": 0,
+          "start_distance": 0,
+          "length": 48,
+          "end_distance": 48,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0a00",
+              "raw": [
+                1,
+                5,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 1,
+              "type_id": 5,
+              "type": "OBJECT_LARGE_WALL",
+              "param_l": 0,
+              "foreground_y": 0,
+              "opening": {
+                "min_x": 35,
+                "max_x": 53,
+                "min_y": 48,
+                "max_y": 64,
+                "z": 41
+              },
+              "meaning": "Large solid fortress wall (top gate x:35..53, y:48..64)"
+            },
+            {
+              "address": "0x0a04",
+              "raw": [
+                29,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 29,
+              "cumulative_distance": 29,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0a08",
+              "raw": [
+                40,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 40,
+              "cumulative_distance": 40,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0a0c",
+              "raw": [
+                48,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 48,
+              "cumulative_distance": 48,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 1,
+          "start_distance": 48,
+          "length": 66,
+          "end_distance": 114,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0a10",
+              "raw": [
+                1,
+                0,
+                5,
+                0
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 49,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 5,
+              "foreground_y": 0,
+              "meaning": "Start 5 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0a14",
+              "raw": [
+                1,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 49,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0a18",
+              "raw": [
+                18,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 18,
+              "cumulative_distance": 66,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0a1c",
+              "raw": [
+                18,
+                1,
+                0,
+                42
+              ],
+              "distance_since_checkpoint": 18,
+              "cumulative_distance": 66,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 42,
+              "meaning": "Fuel tank at fy=0x2a (min_x=41, z=27)",
+              "world_min_x": 41,
+              "world_max_x": 53,
+              "world_z": 27
+            },
+            {
+              "address": "0x0a20",
+              "raw": [
+                26,
+                3,
+                139,
+                10
+              ],
+              "distance_since_checkpoint": 26,
+              "cumulative_distance": 74,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 139,
+              "foreground_y": 10,
+              "silo_fire_mode": "always_fires_at_z_0x0b",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (always_fires_at_z_0x0b)"
+            },
+            {
+              "address": "0x0a24",
+              "raw": [
+                35,
+                3,
+                0,
+                35
+              ],
+              "distance_since_checkpoint": 35,
+              "cumulative_distance": 83,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 35,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 36,
+              "world_max_x": 48,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x23 (player_tracking)"
+            },
+            {
+              "address": "0x0a28",
+              "raw": [
+                44,
+                3,
+                0,
+                60
+              ],
+              "distance_since_checkpoint": 44,
+              "cumulative_distance": 92,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 60,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 49,
+              "world_max_x": 61,
+              "world_z": 26,
+              "meaning": "Rocket silo at fy=0x3c (player_tracking)"
+            },
+            {
+              "address": "0x0a2c",
+              "raw": [
+                48,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 48,
+              "cumulative_distance": 96,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0a30",
+              "raw": [
+                53,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 53,
+              "cumulative_distance": 101,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0a34",
+              "raw": [
+                60,
+                2,
+                0,
+                38
+              ],
+              "distance_since_checkpoint": 60,
+              "cumulative_distance": 108,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 38,
+              "meaning": "Gun turret at fy=0x26 (min_x=39, z=28)",
+              "world_min_x": 39,
+              "world_max_x": 51,
+              "world_z": 28
+            },
+            {
+              "address": "0x0a38",
+              "raw": [
+                66,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 66,
+              "cumulative_distance": 114,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 2,
+          "start_distance": 114,
+          "length": 80,
+          "end_distance": 194,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0a3c",
+              "raw": [
+                3,
+                3,
+                138,
+                32
+              ],
+              "distance_since_checkpoint": 3,
+              "cumulative_distance": 117,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 138,
+              "foreground_y": 32,
+              "silo_fire_mode": "always_fires_at_z_0x0a",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (always_fires_at_z_0x0a)"
+            },
+            {
+              "address": "0x0a40",
+              "raw": [
+                11,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 11,
+              "cumulative_distance": 125,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0a44",
+              "raw": [
+                11,
+                3,
+                0,
+                60
+              ],
+              "distance_since_checkpoint": 11,
+              "cumulative_distance": 125,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 60,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 49,
+              "world_max_x": 61,
+              "world_z": 26,
+              "meaning": "Rocket silo at fy=0x3c (player_tracking)"
+            },
+            {
+              "address": "0x0a48",
+              "raw": [
+                14,
+                0,
+                4,
+                0
+              ],
+              "distance_since_checkpoint": 14,
+              "cumulative_distance": 128,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 4,
+              "foreground_y": 0,
+              "meaning": "Start 4 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0a4c",
+              "raw": [
+                22,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 22,
+              "cumulative_distance": 136,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0a50",
+              "raw": [
+                29,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 29,
+              "cumulative_distance": 143,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0a54",
+              "raw": [
+                37,
+                6,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 151,
+              "type_id": 6,
+              "type": "OBJECT_SMALL_WALL",
+              "param_l": 0,
+              "foreground_y": 32,
+              "world_min_x": 23,
+              "world_max_x": 54,
+              "world_z": 31,
+              "meaning": "Small ground wall, length_param=0 at fy=0x20"
+            },
+            {
+              "address": "0x0a58",
+              "raw": [
+                37,
+                3,
+                0,
+                60
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 151,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 60,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 49,
+              "world_max_x": 61,
+              "world_z": 26,
+              "meaning": "Rocket silo at fy=0x3c (player_tracking)"
+            },
+            {
+              "address": "0x0a5c",
+              "raw": [
+                48,
+                2,
+                0,
+                60
+              ],
+              "distance_since_checkpoint": 48,
+              "cumulative_distance": 162,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 60,
+              "meaning": "Gun turret at fy=0x3c (min_x=50, z=25)",
+              "world_min_x": 50,
+              "world_max_x": 62,
+              "world_z": 25
+            },
+            {
+              "address": "0x0a60",
+              "raw": [
+                48,
+                1,
+                0,
+                22
+              ],
+              "distance_since_checkpoint": 48,
+              "cumulative_distance": 162,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 22,
+              "meaning": "Fuel tank at fy=0x16 (min_x=31, z=30)",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30
+            },
+            {
+              "address": "0x0a64",
+              "raw": [
+                56,
+                2,
+                0,
+                22
+              ],
+              "distance_since_checkpoint": 56,
+              "cumulative_distance": 170,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 22,
+              "meaning": "Gun turret at fy=0x16 (min_x=31, z=30)",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30
+            },
+            {
+              "address": "0x0a68",
+              "raw": [
+                69,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 69,
+              "cumulative_distance": 183,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0a6c",
+              "raw": [
+                69,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 69,
+              "cumulative_distance": 183,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0a70",
+              "raw": [
+                80,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 80,
+              "cumulative_distance": 194,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 3,
+          "start_distance": 194,
+          "length": 40,
+          "end_distance": 234,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0a74",
+              "raw": [
+                10,
+                0,
+                2,
+                0
+              ],
+              "distance_since_checkpoint": 10,
+              "cumulative_distance": 204,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 2,
+              "foreground_y": 0,
+              "meaning": "Start 2 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0a78",
+              "raw": [
+                10,
+                2,
+                0,
+                16
+              ],
+              "distance_since_checkpoint": 10,
+              "cumulative_distance": 204,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 16,
+              "meaning": "Gun turret at fy=0x10 (min_x=28, z=30)",
+              "world_min_x": 28,
+              "world_max_x": 40,
+              "world_z": 30
+            },
+            {
+              "address": "0x0a7c",
+              "raw": [
+                10,
+                3,
+                0,
+                64
+              ],
+              "distance_since_checkpoint": 10,
+              "cumulative_distance": 204,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 64,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 51,
+              "world_max_x": 63,
+              "world_z": 25,
+              "meaning": "Rocket silo at fy=0x40 (player_tracking)"
+            },
+            {
+              "address": "0x0a80",
+              "raw": [
+                16,
+                1,
+                0,
+                64
+              ],
+              "distance_since_checkpoint": 16,
+              "cumulative_distance": 210,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 64,
+              "meaning": "Fuel tank at fy=0x40 (min_x=52, z=24)",
+              "world_min_x": 52,
+              "world_max_x": 64,
+              "world_z": 24
+            },
+            {
+              "address": "0x0a84",
+              "raw": [
+                21,
+                3,
+                0,
+                40
+              ],
+              "distance_since_checkpoint": 21,
+              "cumulative_distance": 215,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 40,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 39,
+              "world_max_x": 51,
+              "world_z": 28,
+              "meaning": "Rocket silo at fy=0x28 (player_tracking)"
+            },
+            {
+              "address": "0x0a88",
+              "raw": [
+                24,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 24,
+              "cumulative_distance": 218,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0a8c",
+              "raw": [
+                32,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 32,
+              "cumulative_distance": 226,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0a90",
+              "raw": [
+                40,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 40,
+              "cumulative_distance": 234,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 4,
+          "start_distance": 234,
+          "length": 88,
+          "end_distance": 322,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0a94",
+              "raw": [
+                13,
+                0,
+                4,
+                0
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 247,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 4,
+              "foreground_y": 0,
+              "meaning": "Start 4 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0a98",
+              "raw": [
+                16,
+                2,
+                0,
+                26
+              ],
+              "distance_since_checkpoint": 16,
+              "cumulative_distance": 250,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 26,
+              "meaning": "Gun turret at fy=0x1a (min_x=33, z=29)",
+              "world_min_x": 33,
+              "world_max_x": 45,
+              "world_z": 29
+            },
+            {
+              "address": "0x0a9c",
+              "raw": [
+                16,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 16,
+              "cumulative_distance": 250,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0aa0",
+              "raw": [
+                25,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 25,
+              "cumulative_distance": 259,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0aa4",
+              "raw": [
+                32,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 32,
+              "cumulative_distance": 266,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0aa8",
+              "raw": [
+                37,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 271,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0aac",
+              "raw": [
+                37,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 271,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0ab0",
+              "raw": [
+                49,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 49,
+              "cumulative_distance": 283,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0ab4",
+              "raw": [
+                57,
+                3,
+                0,
+                28
+              ],
+              "distance_since_checkpoint": 57,
+              "cumulative_distance": 291,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 28,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 33,
+              "world_max_x": 45,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x1c (player_tracking)"
+            },
+            {
+              "address": "0x0ab8",
+              "raw": [
+                65,
+                3,
+                0,
+                46
+              ],
+              "distance_since_checkpoint": 65,
+              "cumulative_distance": 299,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 46,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 42,
+              "world_max_x": 54,
+              "world_z": 28,
+              "meaning": "Rocket silo at fy=0x2e (player_tracking)"
+            },
+            {
+              "address": "0x0abc",
+              "raw": [
+                73,
+                3,
+                0,
+                65
+              ],
+              "distance_since_checkpoint": 73,
+              "cumulative_distance": 307,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 65,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 51,
+              "world_max_x": 63,
+              "world_z": 25,
+              "meaning": "Rocket silo at fy=0x41 (player_tracking)"
+            },
+            {
+              "address": "0x0ac0",
+              "raw": [
+                77,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 77,
+              "cumulative_distance": 311,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0ac4",
+              "raw": [
+                80,
+                2,
+                0,
+                37
+              ],
+              "distance_since_checkpoint": 80,
+              "cumulative_distance": 314,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 37,
+              "meaning": "Gun turret at fy=0x25 (min_x=38, z=28)",
+              "world_min_x": 38,
+              "world_max_x": 50,
+              "world_z": 28
+            },
+            {
+              "address": "0x0ac8",
+              "raw": [
+                88,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 88,
+              "cumulative_distance": 322,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 5,
+          "start_distance": 322,
+          "length": 160,
+          "end_distance": 482,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0acc",
+              "raw": [
+                13,
+                2,
+                0,
+                16
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 335,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 16,
+              "meaning": "Gun turret at fy=0x10 (min_x=28, z=30)",
+              "world_min_x": 28,
+              "world_max_x": 40,
+              "world_z": 30
+            },
+            {
+              "address": "0x0ad0",
+              "raw": [
+                23,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 23,
+              "cumulative_distance": 345,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0ad4",
+              "raw": [
+                23,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 23,
+              "cumulative_distance": 345,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0ad8",
+              "raw": [
+                25,
+                0,
+                6,
+                0
+              ],
+              "distance_since_checkpoint": 25,
+              "cumulative_distance": 347,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 6,
+              "foreground_y": 0,
+              "meaning": "Start 6 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0adc",
+              "raw": [
+                37,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 359,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0ae0",
+              "raw": [
+                37,
+                2,
+                0,
+                42
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 359,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 42,
+              "meaning": "Gun turret at fy=0x2a (min_x=41, z=27)",
+              "world_min_x": 41,
+              "world_max_x": 53,
+              "world_z": 27
+            },
+            {
+              "address": "0x0ae4",
+              "raw": [
+                49,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 49,
+              "cumulative_distance": 371,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0ae8",
+              "raw": [
+                49,
+                6,
+                3,
+                60
+              ],
+              "distance_since_checkpoint": 49,
+              "cumulative_distance": 371,
+              "type_id": 6,
+              "type": "OBJECT_SMALL_WALL",
+              "param_l": 3,
+              "foreground_y": 60,
+              "world_min_x": 37,
+              "world_max_x": 92,
+              "world_z": 28,
+              "meaning": "Small ground wall, length_param=3 at fy=0x3c"
+            },
+            {
+              "address": "0x0aec",
+              "raw": [
+                56,
+                1,
+                0,
+                52
+              ],
+              "distance_since_checkpoint": 56,
+              "cumulative_distance": 378,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 52,
+              "meaning": "Fuel tank at fy=0x34 (min_x=46, z=26)",
+              "world_min_x": 46,
+              "world_max_x": 58,
+              "world_z": 26
+            },
+            {
+              "address": "0x0af0",
+              "raw": [
+                61,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 61,
+              "cumulative_distance": 383,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0af4",
+              "raw": [
+                64,
+                2,
+                0,
+                52
+              ],
+              "distance_since_checkpoint": 64,
+              "cumulative_distance": 386,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 52,
+              "meaning": "Gun turret at fy=0x34 (min_x=46, z=26)",
+              "world_min_x": 46,
+              "world_max_x": 58,
+              "world_z": 26
+            },
+            {
+              "address": "0x0af8",
+              "raw": [
+                77,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 77,
+              "cumulative_distance": 399,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0afc",
+              "raw": [
+                87,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 87,
+              "cumulative_distance": 409,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0b00",
+              "raw": [
+                87,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 87,
+              "cumulative_distance": 409,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0b04",
+              "raw": [
+                87,
+                3,
+                0,
+                56
+              ],
+              "distance_since_checkpoint": 87,
+              "cumulative_distance": 409,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 56,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 47,
+              "world_max_x": 59,
+              "world_z": 26,
+              "meaning": "Rocket silo at fy=0x38 (player_tracking)"
+            },
+            {
+              "address": "0x0b08",
+              "raw": [
+                97,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 97,
+              "cumulative_distance": 419,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0b0c",
+              "raw": [
+                104,
+                4,
+                1,
+                0
+              ],
+              "distance_since_checkpoint": 104,
+              "cumulative_distance": 426,
+              "type_id": 4,
+              "type": "OBJECT_ELECTRIC_WALL",
+              "param_l": 1,
+              "foreground_y": 0,
+              "opening": {
+                "min_x": 27,
+                "max_x": 51,
+                "min_y": 32,
+                "max_y": 40,
+                "z": 41
+              },
+              "meaning": "Electric force-field wall (blinking fence + central gate x:27..51, y:32..40)"
+            },
+            {
+              "address": "0x0b10",
+              "raw": [
+                144,
+                1,
+                0,
+                64
+              ],
+              "distance_since_checkpoint": 144,
+              "cumulative_distance": 466,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 64,
+              "meaning": "Fuel tank at fy=0x40 (min_x=52, z=24)",
+              "world_min_x": 52,
+              "world_max_x": 64,
+              "world_z": 24
+            },
+            {
+              "address": "0x0b14",
+              "raw": [
+                160,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 160,
+              "cumulative_distance": 482,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 6,
+          "start_distance": 482,
+          "length": 96,
+          "end_distance": 578,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0b18",
+              "raw": [
+                1,
+                0,
+                6,
+                0
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 483,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 6,
+              "foreground_y": 0,
+              "meaning": "Start 6 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0b1c",
+              "raw": [
+                1,
+                2,
+                0,
+                16
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 483,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 16,
+              "meaning": "Gun turret at fy=0x10 (min_x=28, z=30)",
+              "world_min_x": 28,
+              "world_max_x": 40,
+              "world_z": 30
+            },
+            {
+              "address": "0x0b20",
+              "raw": [
+                1,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 483,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0b24",
+              "raw": [
+                13,
+                2,
+                0,
+                16
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 495,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 16,
+              "meaning": "Gun turret at fy=0x10 (min_x=28, z=30)",
+              "world_min_x": 28,
+              "world_max_x": 40,
+              "world_z": 30
+            },
+            {
+              "address": "0x0b28",
+              "raw": [
+                13,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 495,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0b2c",
+              "raw": [
+                25,
+                2,
+                0,
+                16
+              ],
+              "distance_since_checkpoint": 25,
+              "cumulative_distance": 507,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 16,
+              "meaning": "Gun turret at fy=0x10 (min_x=28, z=30)",
+              "world_min_x": 28,
+              "world_max_x": 40,
+              "world_z": 30
+            },
+            {
+              "address": "0x0b30",
+              "raw": [
+                25,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 25,
+              "cumulative_distance": 507,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0b34",
+              "raw": [
+                37,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 519,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0b38",
+              "raw": [
+                37,
+                2,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 519,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 32,
+              "meaning": "Gun turret at fy=0x20 (min_x=36, z=28)",
+              "world_min_x": 36,
+              "world_max_x": 48,
+              "world_z": 28
+            },
+            {
+              "address": "0x0b3c",
+              "raw": [
+                45,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 45,
+              "cumulative_distance": 527,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0b40",
+              "raw": [
+                45,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 45,
+              "cumulative_distance": 527,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0b44",
+              "raw": [
+                53,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 53,
+              "cumulative_distance": 535,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0b48",
+              "raw": [
+                61,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 61,
+              "cumulative_distance": 543,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0b4c",
+              "raw": [
+                64,
+                3,
+                0,
+                26
+              ],
+              "distance_since_checkpoint": 64,
+              "cumulative_distance": 546,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 26,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x1a (player_tracking)"
+            },
+            {
+              "address": "0x0b50",
+              "raw": [
+                67,
+                3,
+                0,
+                42
+              ],
+              "distance_since_checkpoint": 67,
+              "cumulative_distance": 549,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 42,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 40,
+              "world_max_x": 52,
+              "world_z": 28,
+              "meaning": "Rocket silo at fy=0x2a (player_tracking)"
+            },
+            {
+              "address": "0x0b54",
+              "raw": [
+                70,
+                3,
+                0,
+                58
+              ],
+              "distance_since_checkpoint": 70,
+              "cumulative_distance": 552,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 58,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 48,
+              "world_max_x": 60,
+              "world_z": 26,
+              "meaning": "Rocket silo at fy=0x3a (player_tracking)"
+            },
+            {
+              "address": "0x0b58",
+              "raw": [
+                74,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 74,
+              "cumulative_distance": 556,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0b5c",
+              "raw": [
+                74,
+                3,
+                0,
+                54
+              ],
+              "distance_since_checkpoint": 74,
+              "cumulative_distance": 556,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 54,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 46,
+              "world_max_x": 58,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x36 (player_tracking)"
+            },
+            {
+              "address": "0x0b60",
+              "raw": [
+                80,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 80,
+              "cumulative_distance": 562,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0b64",
+              "raw": [
+                80,
+                1,
+                0,
+                54
+              ],
+              "distance_since_checkpoint": 80,
+              "cumulative_distance": 562,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 54,
+              "meaning": "Fuel tank at fy=0x36 (min_x=47, z=26)",
+              "world_min_x": 47,
+              "world_max_x": 59,
+              "world_z": 26
+            },
+            {
+              "address": "0x0b68",
+              "raw": [
+                96,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 96,
+              "cumulative_distance": 578,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 7,
+          "start_distance": 578,
+          "length": 80,
+          "end_distance": 658,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0b6c",
+              "raw": [
+                13,
+                0,
+                4,
+                0
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 591,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 4,
+              "foreground_y": 0,
+              "meaning": "Start 4 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0b70",
+              "raw": [
+                13,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 591,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0b74",
+              "raw": [
+                16,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 16,
+              "cumulative_distance": 594,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0b78",
+              "raw": [
+                22,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 22,
+              "cumulative_distance": 600,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0b7c",
+              "raw": [
+                32,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 32,
+              "cumulative_distance": 610,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0b80",
+              "raw": [
+                37,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 615,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0b84",
+              "raw": [
+                49,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 49,
+              "cumulative_distance": 627,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0b88",
+              "raw": [
+                61,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 61,
+              "cumulative_distance": 639,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0b8c",
+              "raw": [
+                80,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 80,
+              "cumulative_distance": 658,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 8,
+          "start_distance": 658,
+          "length": 128,
+          "end_distance": 786,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0b90",
+              "raw": [
+                10,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 10,
+              "cumulative_distance": 668,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0b94",
+              "raw": [
+                15,
+                0,
+                3,
+                0
+              ],
+              "distance_since_checkpoint": 15,
+              "cumulative_distance": 673,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 3,
+              "foreground_y": 0,
+              "meaning": "Start 3 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0b98",
+              "raw": [
+                17,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 17,
+              "cumulative_distance": 675,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0b9c",
+              "raw": [
+                24,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 24,
+              "cumulative_distance": 682,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0ba0",
+              "raw": [
+                26,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 26,
+              "cumulative_distance": 684,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0ba4",
+              "raw": [
+                35,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 35,
+              "cumulative_distance": 693,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0ba8",
+              "raw": [
+                35,
+                3,
+                0,
+                41
+              ],
+              "distance_since_checkpoint": 35,
+              "cumulative_distance": 693,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 41,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 39,
+              "world_max_x": 51,
+              "world_z": 28,
+              "meaning": "Rocket silo at fy=0x29 (player_tracking)"
+            },
+            {
+              "address": "0x0bac",
+              "raw": [
+                51,
+                6,
+                2,
+                64
+              ],
+              "distance_since_checkpoint": 51,
+              "cumulative_distance": 709,
+              "type_id": 6,
+              "type": "OBJECT_SMALL_WALL",
+              "param_l": 2,
+              "foreground_y": 64,
+              "world_min_x": 39,
+              "world_max_x": 86,
+              "world_z": 27,
+              "meaning": "Small ground wall, length_param=2 at fy=0x40"
+            },
+            {
+              "address": "0x0bb0",
+              "raw": [
+                64,
+                1,
+                0,
+                60
+              ],
+              "distance_since_checkpoint": 64,
+              "cumulative_distance": 722,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 60,
+              "meaning": "Fuel tank at fy=0x3c (min_x=50, z=25)",
+              "world_min_x": 50,
+              "world_max_x": 62,
+              "world_z": 25
+            },
+            {
+              "address": "0x0bb4",
+              "raw": [
+                67,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 67,
+              "cumulative_distance": 725,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0bb8",
+              "raw": [
+                81,
+                4,
+                1,
+                0
+              ],
+              "distance_since_checkpoint": 81,
+              "cumulative_distance": 739,
+              "type_id": 4,
+              "type": "OBJECT_ELECTRIC_WALL",
+              "param_l": 1,
+              "foreground_y": 0,
+              "opening": {
+                "min_x": 27,
+                "max_x": 51,
+                "min_y": 32,
+                "max_y": 40,
+                "z": 41
+              },
+              "meaning": "Electric force-field wall (blinking fence + central gate x:27..51, y:32..40)"
+            },
+            {
+              "address": "0x0bbc",
+              "raw": [
+                112,
+                1,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 112,
+              "cumulative_distance": 770,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 48,
+              "meaning": "Fuel tank at fy=0x30 (min_x=44, z=26)",
+              "world_min_x": 44,
+              "world_max_x": 56,
+              "world_z": 26
+            },
+            {
+              "address": "0x0bc0",
+              "raw": [
+                128,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 128,
+              "cumulative_distance": 786,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 9,
+          "start_distance": 786,
+          "length": 176,
+          "end_distance": 962,
+          "ends_level": true,
+          "records": [
+            {
+              "address": "0x0bc4",
+              "raw": [
+                13,
+                0,
+                5,
+                0
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 799,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 5,
+              "foreground_y": 0,
+              "meaning": "Start 5 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0bc8",
+              "raw": [
+                16,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 16,
+              "cumulative_distance": 802,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0bcc",
+              "raw": [
+                23,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 23,
+              "cumulative_distance": 809,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0bd0",
+              "raw": [
+                26,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 26,
+              "cumulative_distance": 812,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0bd4",
+              "raw": [
+                34,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 34,
+              "cumulative_distance": 820,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0bd8",
+              "raw": [
+                41,
+                1,
+                0,
+                22
+              ],
+              "distance_since_checkpoint": 41,
+              "cumulative_distance": 827,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 22,
+              "meaning": "Fuel tank at fy=0x16 (min_x=31, z=30)",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30
+            },
+            {
+              "address": "0x0bdc",
+              "raw": [
+                41,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 41,
+              "cumulative_distance": 827,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0be0",
+              "raw": [
+                52,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 52,
+              "cumulative_distance": 838,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0be4",
+              "raw": [
+                58,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 58,
+              "cumulative_distance": 844,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0be8",
+              "raw": [
+                64,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 64,
+              "cumulative_distance": 850,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0bec",
+              "raw": [
+                67,
+                2,
+                0,
+                22
+              ],
+              "distance_since_checkpoint": 67,
+              "cumulative_distance": 853,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 22,
+              "meaning": "Gun turret at fy=0x16 (min_x=31, z=30)",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30
+            },
+            {
+              "address": "0x0bf0",
+              "raw": [
+                73,
+                8,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 73,
+              "cumulative_distance": 859,
+              "type_id": 8,
+              "type": "OBJECT_BOSS",
+              "param_l": 0,
+              "foreground_y": 10,
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31,
+              "meaning": "Fortress boss target at fy=0x0a"
+            },
+            {
+              "address": "0x0bf4",
+              "raw": [
+                76,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 76,
+              "cumulative_distance": 862,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0bf8",
+              "raw": [
+                160,
+                8,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 160,
+              "cumulative_distance": 946,
+              "type_id": 8,
+              "type": "OBJECT_BOSS",
+              "param_l": 0,
+              "foreground_y": 10,
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31,
+              "meaning": "Fortress boss target at fy=0x0a"
+            },
+            {
+              "address": "0x0bfc",
+              "raw": [
+                176,
+                255,
+                1,
+                0
+              ],
+              "distance_since_checkpoint": 176,
+              "cumulative_distance": 962,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 1,
+              "foreground_y": 0,
+              "is_end_of_level": true,
+              "meaning": "END OF LEVEL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "start_address": "0x0c00",
+      "end_address": "0x0e67",
+      "byte_size": 616,
+      "total_distance": 1069,
+      "section_count": 10,
+      "object_counts": {
+        "OBJECT_LARGE_WALL": 2,
+        "OBJECT_FUEL": 26,
+        "OBJECT_SILO": 57,
+        "PANEL_RUN": 10,
+        "OBJECT_TURRET": 31,
+        "OBJECT_SMALL_WALL": 4,
+        "OBJECT_FIGHTER": 11,
+        "OBJECT_ELECTRIC_WALL": 1,
+        "OBJECT_BOSS": 2
+      },
+      "sections": [
+        {
+          "section": 0,
+          "start_distance": 0,
+          "length": 60,
+          "end_distance": 60,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0c00",
+              "raw": [
+                1,
+                5,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 1,
+              "type_id": 5,
+              "type": "OBJECT_LARGE_WALL",
+              "param_l": 0,
+              "foreground_y": 0,
+              "opening": {
+                "min_x": 35,
+                "max_x": 53,
+                "min_y": 48,
+                "max_y": 64,
+                "z": 41
+              },
+              "meaning": "Large solid fortress wall (top gate x:35..53, y:48..64)"
+            },
+            {
+              "address": "0x0c04",
+              "raw": [
+                34,
+                1,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 34,
+              "cumulative_distance": 34,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 48,
+              "meaning": "Fuel tank at fy=0x30 (min_x=44, z=26)",
+              "world_min_x": 44,
+              "world_max_x": 56,
+              "world_z": 26
+            },
+            {
+              "address": "0x0c08",
+              "raw": [
+                44,
+                1,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 44,
+              "cumulative_distance": 44,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 32,
+              "meaning": "Fuel tank at fy=0x20 (min_x=36, z=28)",
+              "world_min_x": 36,
+              "world_max_x": 48,
+              "world_z": 28
+            },
+            {
+              "address": "0x0c0c",
+              "raw": [
+                52,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 52,
+              "cumulative_distance": 52,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0c10",
+              "raw": [
+                56,
+                3,
+                0,
+                38
+              ],
+              "distance_since_checkpoint": 56,
+              "cumulative_distance": 56,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 38,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 38,
+              "world_max_x": 50,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x26 (player_tracking)"
+            },
+            {
+              "address": "0x0c14",
+              "raw": [
+                60,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 60,
+              "cumulative_distance": 60,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 1,
+          "start_distance": 60,
+          "length": 86,
+          "end_distance": 146,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0c18",
+              "raw": [
+                1,
+                0,
+                6,
+                0
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 61,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 6,
+              "foreground_y": 0,
+              "meaning": "Start 6 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0c1c",
+              "raw": [
+                1,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 61,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0c20",
+              "raw": [
+                9,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 9,
+              "cumulative_distance": 69,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0c24",
+              "raw": [
+                19,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 19,
+              "cumulative_distance": 79,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0c28",
+              "raw": [
+                19,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 19,
+              "cumulative_distance": 79,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0c2c",
+              "raw": [
+                32,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 32,
+              "cumulative_distance": 92,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0c30",
+              "raw": [
+                40,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 40,
+              "cumulative_distance": 100,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0c34",
+              "raw": [
+                49,
+                3,
+                0,
+                28
+              ],
+              "distance_since_checkpoint": 49,
+              "cumulative_distance": 109,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 28,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 33,
+              "world_max_x": 45,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x1c (player_tracking)"
+            },
+            {
+              "address": "0x0c38",
+              "raw": [
+                58,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 58,
+              "cumulative_distance": 118,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0c3c",
+              "raw": [
+                64,
+                2,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 64,
+              "cumulative_distance": 124,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 48,
+              "meaning": "Gun turret at fy=0x30 (min_x=44, z=26)",
+              "world_min_x": 44,
+              "world_max_x": 56,
+              "world_z": 26
+            },
+            {
+              "address": "0x0c40",
+              "raw": [
+                73,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 73,
+              "cumulative_distance": 133,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0c44",
+              "raw": [
+                73,
+                1,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 73,
+              "cumulative_distance": 133,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 48,
+              "meaning": "Fuel tank at fy=0x30 (min_x=44, z=26)",
+              "world_min_x": 44,
+              "world_max_x": 56,
+              "world_z": 26
+            },
+            {
+              "address": "0x0c48",
+              "raw": [
+                84,
+                3,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 84,
+              "cumulative_distance": 144,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 24,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x18 (player_tracking)"
+            },
+            {
+              "address": "0x0c4c",
+              "raw": [
+                86,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 86,
+              "cumulative_distance": 146,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 2,
+          "start_distance": 146,
+          "length": 96,
+          "end_distance": 242,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0c50",
+              "raw": [
+                13,
+                0,
+                6,
+                0
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 159,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 6,
+              "foreground_y": 0,
+              "meaning": "Start 6 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0c54",
+              "raw": [
+                13,
+                2,
+                0,
+                28
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 159,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 28,
+              "meaning": "Gun turret at fy=0x1c (min_x=34, z=29)",
+              "world_min_x": 34,
+              "world_max_x": 46,
+              "world_z": 29
+            },
+            {
+              "address": "0x0c58",
+              "raw": [
+                21,
+                2,
+                0,
+                28
+              ],
+              "distance_since_checkpoint": 21,
+              "cumulative_distance": 167,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 28,
+              "meaning": "Gun turret at fy=0x1c (min_x=34, z=29)",
+              "world_min_x": 34,
+              "world_max_x": 46,
+              "world_z": 29
+            },
+            {
+              "address": "0x0c5c",
+              "raw": [
+                27,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 27,
+              "cumulative_distance": 173,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0c60",
+              "raw": [
+                32,
+                1,
+                0,
+                28
+              ],
+              "distance_since_checkpoint": 32,
+              "cumulative_distance": 178,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 28,
+              "meaning": "Fuel tank at fy=0x1c (min_x=34, z=29)",
+              "world_min_x": 34,
+              "world_max_x": 46,
+              "world_z": 29
+            },
+            {
+              "address": "0x0c64",
+              "raw": [
+                36,
+                3,
+                138,
+                10
+              ],
+              "distance_since_checkpoint": 36,
+              "cumulative_distance": 182,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 138,
+              "foreground_y": 10,
+              "silo_fire_mode": "always_fires_at_z_0x0a",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (always_fires_at_z_0x0a)"
+            },
+            {
+              "address": "0x0c68",
+              "raw": [
+                41,
+                6,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 41,
+              "cumulative_distance": 187,
+              "type_id": 6,
+              "type": "OBJECT_SMALL_WALL",
+              "param_l": 0,
+              "foreground_y": 32,
+              "world_min_x": 23,
+              "world_max_x": 54,
+              "world_z": 31,
+              "meaning": "Small ground wall, length_param=0 at fy=0x20"
+            },
+            {
+              "address": "0x0c6c",
+              "raw": [
+                42,
+                3,
+                0,
+                64
+              ],
+              "distance_since_checkpoint": 42,
+              "cumulative_distance": 188,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 64,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 51,
+              "world_max_x": 63,
+              "world_z": 25,
+              "meaning": "Rocket silo at fy=0x40 (player_tracking)"
+            },
+            {
+              "address": "0x0c70",
+              "raw": [
+                50,
+                2,
+                0,
+                64
+              ],
+              "distance_since_checkpoint": 50,
+              "cumulative_distance": 196,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 64,
+              "meaning": "Gun turret at fy=0x40 (min_x=52, z=24)",
+              "world_min_x": 52,
+              "world_max_x": 64,
+              "world_z": 24
+            },
+            {
+              "address": "0x0c74",
+              "raw": [
+                54,
+                1,
+                0,
+                64
+              ],
+              "distance_since_checkpoint": 54,
+              "cumulative_distance": 200,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 64,
+              "meaning": "Fuel tank at fy=0x40 (min_x=52, z=24)",
+              "world_min_x": 52,
+              "world_max_x": 64,
+              "world_z": 24
+            },
+            {
+              "address": "0x0c78",
+              "raw": [
+                61,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 61,
+              "cumulative_distance": 207,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0c7c",
+              "raw": [
+                64,
+                6,
+                2,
+                81
+              ],
+              "distance_since_checkpoint": 64,
+              "cumulative_distance": 210,
+              "type_id": 6,
+              "type": "OBJECT_SMALL_WALL",
+              "param_l": 2,
+              "foreground_y": 81,
+              "world_min_x": 47,
+              "world_max_x": 94,
+              "world_z": 25,
+              "meaning": "Small ground wall, length_param=2 at fy=0x51"
+            },
+            {
+              "address": "0x0c80",
+              "raw": [
+                69,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 69,
+              "cumulative_distance": 215,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0c84",
+              "raw": [
+                74,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 74,
+              "cumulative_distance": 220,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0c88",
+              "raw": [
+                80,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 80,
+              "cumulative_distance": 226,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0c8c",
+              "raw": [
+                96,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 96,
+              "cumulative_distance": 242,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 3,
+          "start_distance": 242,
+          "length": 96,
+          "end_distance": 338,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0c90",
+              "raw": [
+                1,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 243,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0c94",
+              "raw": [
+                13,
+                0,
+                5,
+                0
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 255,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 5,
+              "foreground_y": 0,
+              "meaning": "Start 5 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0c98",
+              "raw": [
+                13,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 255,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0c9c",
+              "raw": [
+                19,
+                3,
+                0,
+                22
+              ],
+              "distance_since_checkpoint": 19,
+              "cumulative_distance": 261,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 22,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 30,
+              "world_max_x": 42,
+              "world_z": 31,
+              "meaning": "Rocket silo at fy=0x16 (player_tracking)"
+            },
+            {
+              "address": "0x0ca0",
+              "raw": [
+                25,
+                3,
+                0,
+                34
+              ],
+              "distance_since_checkpoint": 25,
+              "cumulative_distance": 267,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 34,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 36,
+              "world_max_x": 48,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x22 (player_tracking)"
+            },
+            {
+              "address": "0x0ca4",
+              "raw": [
+                32,
+                3,
+                0,
+                46
+              ],
+              "distance_since_checkpoint": 32,
+              "cumulative_distance": 274,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 46,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 42,
+              "world_max_x": 54,
+              "world_z": 28,
+              "meaning": "Rocket silo at fy=0x2e (player_tracking)"
+            },
+            {
+              "address": "0x0ca8",
+              "raw": [
+                38,
+                2,
+                0,
+                58
+              ],
+              "distance_since_checkpoint": 38,
+              "cumulative_distance": 280,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 58,
+              "meaning": "Gun turret at fy=0x3a (min_x=49, z=25)",
+              "world_min_x": 49,
+              "world_max_x": 61,
+              "world_z": 25
+            },
+            {
+              "address": "0x0cac",
+              "raw": [
+                38,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 38,
+              "cumulative_distance": 280,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0cb0",
+              "raw": [
+                41,
+                3,
+                138,
+                28
+              ],
+              "distance_since_checkpoint": 41,
+              "cumulative_distance": 283,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 138,
+              "foreground_y": 28,
+              "silo_fire_mode": "always_fires_at_z_0x0a",
+              "world_min_x": 33,
+              "world_max_x": 45,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x1c (always_fires_at_z_0x0a)"
+            },
+            {
+              "address": "0x0cb4",
+              "raw": [
+                49,
+                1,
+                0,
+                58
+              ],
+              "distance_since_checkpoint": 49,
+              "cumulative_distance": 291,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 58,
+              "meaning": "Fuel tank at fy=0x3a (min_x=49, z=25)",
+              "world_min_x": 49,
+              "world_max_x": 61,
+              "world_z": 25
+            },
+            {
+              "address": "0x0cb8",
+              "raw": [
+                49,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 49,
+              "cumulative_distance": 291,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0cbc",
+              "raw": [
+                61,
+                2,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 61,
+              "cumulative_distance": 303,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Gun turret at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0cc0",
+              "raw": [
+                68,
+                3,
+                0,
+                58
+              ],
+              "distance_since_checkpoint": 68,
+              "cumulative_distance": 310,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 58,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 48,
+              "world_max_x": 60,
+              "world_z": 26,
+              "meaning": "Rocket silo at fy=0x3a (player_tracking)"
+            },
+            {
+              "address": "0x0cc4",
+              "raw": [
+                68,
+                1,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 68,
+              "cumulative_distance": 310,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Fuel tank at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0cc8",
+              "raw": [
+                96,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 96,
+              "cumulative_distance": 338,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 4,
+          "start_distance": 338,
+          "length": 88,
+          "end_distance": 426,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0ccc",
+              "raw": [
+                1,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 339,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0cd0",
+              "raw": [
+                6,
+                3,
+                0,
+                16
+              ],
+              "distance_since_checkpoint": 6,
+              "cumulative_distance": 344,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 16,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 27,
+              "world_max_x": 39,
+              "world_z": 31,
+              "meaning": "Rocket silo at fy=0x10 (player_tracking)"
+            },
+            {
+              "address": "0x0cd4",
+              "raw": [
+                6,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 6,
+              "cumulative_distance": 344,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0cd8",
+              "raw": [
+                11,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 11,
+              "cumulative_distance": 349,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0cdc",
+              "raw": [
+                16,
+                1,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 16,
+              "cumulative_distance": 354,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 32,
+              "meaning": "Fuel tank at fy=0x20 (min_x=36, z=28)",
+              "world_min_x": 36,
+              "world_max_x": 48,
+              "world_z": 28
+            },
+            {
+              "address": "0x0ce0",
+              "raw": [
+                16,
+                0,
+                5,
+                0
+              ],
+              "distance_since_checkpoint": 16,
+              "cumulative_distance": 354,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 5,
+              "foreground_y": 0,
+              "meaning": "Start 5 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0ce4",
+              "raw": [
+                22,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 22,
+              "cumulative_distance": 360,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0ce8",
+              "raw": [
+                22,
+                3,
+                0,
+                40
+              ],
+              "distance_since_checkpoint": 22,
+              "cumulative_distance": 360,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 40,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 39,
+              "world_max_x": 51,
+              "world_z": 28,
+              "meaning": "Rocket silo at fy=0x28 (player_tracking)"
+            },
+            {
+              "address": "0x0cec",
+              "raw": [
+                32,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 32,
+              "cumulative_distance": 370,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0cf0",
+              "raw": [
+                36,
+                3,
+                138,
+                24
+              ],
+              "distance_since_checkpoint": 36,
+              "cumulative_distance": 374,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 138,
+              "foreground_y": 24,
+              "silo_fire_mode": "always_fires_at_z_0x0a",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x18 (always_fires_at_z_0x0a)"
+            },
+            {
+              "address": "0x0cf4",
+              "raw": [
+                40,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 40,
+              "cumulative_distance": 378,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0cf8",
+              "raw": [
+                42,
+                3,
+                192,
+                54
+              ],
+              "distance_since_checkpoint": 42,
+              "cumulative_distance": 380,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 192,
+              "foreground_y": 54,
+              "silo_fire_mode": "never_fires",
+              "world_min_x": 46,
+              "world_max_x": 58,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x36 (never_fires)"
+            },
+            {
+              "address": "0x0cfc",
+              "raw": [
+                45,
+                2,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 45,
+              "cumulative_distance": 383,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Gun turret at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0d00",
+              "raw": [
+                54,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 54,
+              "cumulative_distance": 392,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0d04",
+              "raw": [
+                54,
+                2,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 54,
+              "cumulative_distance": 392,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 32,
+              "meaning": "Gun turret at fy=0x20 (min_x=36, z=28)",
+              "world_min_x": 36,
+              "world_max_x": 48,
+              "world_z": 28
+            },
+            {
+              "address": "0x0d08",
+              "raw": [
+                54,
+                3,
+                0,
+                52
+              ],
+              "distance_since_checkpoint": 54,
+              "cumulative_distance": 392,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 52,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 45,
+              "world_max_x": 57,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x34 (player_tracking)"
+            },
+            {
+              "address": "0x0d0c",
+              "raw": [
+                64,
+                1,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 64,
+              "cumulative_distance": 402,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Fuel tank at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0d10",
+              "raw": [
+                70,
+                3,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 70,
+              "cumulative_distance": 408,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 24,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x18 (player_tracking)"
+            },
+            {
+              "address": "0x0d14",
+              "raw": [
+                88,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 88,
+              "cumulative_distance": 426,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 5,
+          "start_distance": 426,
+          "length": 176,
+          "end_distance": 602,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0d18",
+              "raw": [
+                6,
+                0,
+                7,
+                0
+              ],
+              "distance_since_checkpoint": 6,
+              "cumulative_distance": 432,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 7,
+              "foreground_y": 0,
+              "meaning": "Start 7 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0d1c",
+              "raw": [
+                9,
+                3,
+                0,
+                19
+              ],
+              "distance_since_checkpoint": 9,
+              "cumulative_distance": 435,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 19,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 28,
+              "world_max_x": 40,
+              "world_z": 31,
+              "meaning": "Rocket silo at fy=0x13 (player_tracking)"
+            },
+            {
+              "address": "0x0d20",
+              "raw": [
+                18,
+                3,
+                0,
+                36
+              ],
+              "distance_since_checkpoint": 18,
+              "cumulative_distance": 444,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 36,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 37,
+              "world_max_x": 49,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x24 (player_tracking)"
+            },
+            {
+              "address": "0x0d24",
+              "raw": [
+                27,
+                2,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 27,
+              "cumulative_distance": 453,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Gun turret at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0d28",
+              "raw": [
+                37,
+                1,
+                0,
+                56
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 463,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 56,
+              "meaning": "Fuel tank at fy=0x38 (min_x=48, z=25)",
+              "world_min_x": 48,
+              "world_max_x": 60,
+              "world_z": 25
+            },
+            {
+              "address": "0x0d2c",
+              "raw": [
+                44,
+                3,
+                0,
+                36
+              ],
+              "distance_since_checkpoint": 44,
+              "cumulative_distance": 470,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 36,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 37,
+              "world_max_x": 49,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x24 (player_tracking)"
+            },
+            {
+              "address": "0x0d30",
+              "raw": [
+                48,
+                3,
+                0,
+                22
+              ],
+              "distance_since_checkpoint": 48,
+              "cumulative_distance": 474,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 22,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 30,
+              "world_max_x": 42,
+              "world_z": 31,
+              "meaning": "Rocket silo at fy=0x16 (player_tracking)"
+            },
+            {
+              "address": "0x0d34",
+              "raw": [
+                51,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 51,
+              "cumulative_distance": 477,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0d38",
+              "raw": [
+                55,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 55,
+              "cumulative_distance": 481,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0d3c",
+              "raw": [
+                64,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 64,
+              "cumulative_distance": 490,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0d40",
+              "raw": [
+                67,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 67,
+              "cumulative_distance": 493,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0d44",
+              "raw": [
+                76,
+                6,
+                3,
+                48
+              ],
+              "distance_since_checkpoint": 76,
+              "cumulative_distance": 502,
+              "type_id": 6,
+              "type": "OBJECT_SMALL_WALL",
+              "param_l": 3,
+              "foreground_y": 48,
+              "world_min_x": 31,
+              "world_max_x": 86,
+              "world_z": 29,
+              "meaning": "Small ground wall, length_param=3 at fy=0x30"
+            },
+            {
+              "address": "0x0d48",
+              "raw": [
+                79,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 79,
+              "cumulative_distance": 505,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0d4c",
+              "raw": [
+                93,
+                1,
+                0,
+                56
+              ],
+              "distance_since_checkpoint": 93,
+              "cumulative_distance": 519,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 56,
+              "meaning": "Fuel tank at fy=0x38 (min_x=48, z=25)",
+              "world_min_x": 48,
+              "world_max_x": 60,
+              "world_z": 25
+            },
+            {
+              "address": "0x0d50",
+              "raw": [
+                99,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 99,
+              "cumulative_distance": 525,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0d54",
+              "raw": [
+                105,
+                2,
+                0,
+                56
+              ],
+              "distance_since_checkpoint": 105,
+              "cumulative_distance": 531,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 56,
+              "meaning": "Gun turret at fy=0x38 (min_x=48, z=25)",
+              "world_min_x": 48,
+              "world_max_x": 60,
+              "world_z": 25
+            },
+            {
+              "address": "0x0d58",
+              "raw": [
+                114,
+                4,
+                1,
+                0
+              ],
+              "distance_since_checkpoint": 114,
+              "cumulative_distance": 540,
+              "type_id": 4,
+              "type": "OBJECT_ELECTRIC_WALL",
+              "param_l": 1,
+              "foreground_y": 0,
+              "opening": {
+                "min_x": 27,
+                "max_x": 51,
+                "min_y": 32,
+                "max_y": 40,
+                "z": 41
+              },
+              "meaning": "Electric force-field wall (blinking fence + central gate x:27..51, y:32..40)"
+            },
+            {
+              "address": "0x0d5c",
+              "raw": [
+                116,
+                3,
+                0,
+                20
+              ],
+              "distance_since_checkpoint": 116,
+              "cumulative_distance": 542,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 20,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 29,
+              "world_max_x": 41,
+              "world_z": 31,
+              "meaning": "Rocket silo at fy=0x14 (player_tracking)"
+            },
+            {
+              "address": "0x0d60",
+              "raw": [
+                120,
+                3,
+                0,
+                36
+              ],
+              "distance_since_checkpoint": 120,
+              "cumulative_distance": 546,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 36,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 37,
+              "world_max_x": 49,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x24 (player_tracking)"
+            },
+            {
+              "address": "0x0d64",
+              "raw": [
+                142,
+                1,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 142,
+              "cumulative_distance": 568,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Fuel tank at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0d68",
+              "raw": [
+                176,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 176,
+              "cumulative_distance": 602,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 6,
+          "start_distance": 602,
+          "length": 101,
+          "end_distance": 703,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0d6c",
+              "raw": [
+                1,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 603,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0d70",
+              "raw": [
+                1,
+                0,
+                6,
+                0
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 603,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 6,
+              "foreground_y": 0,
+              "meaning": "Start 6 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0d74",
+              "raw": [
+                6,
+                3,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 6,
+              "cumulative_distance": 608,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 24,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x18 (player_tracking)"
+            },
+            {
+              "address": "0x0d78",
+              "raw": [
+                13,
+                2,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 615,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Gun turret at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0d7c",
+              "raw": [
+                21,
+                3,
+                0,
+                16
+              ],
+              "distance_since_checkpoint": 21,
+              "cumulative_distance": 623,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 16,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 27,
+              "world_max_x": 39,
+              "world_z": 31,
+              "meaning": "Rocket silo at fy=0x10 (player_tracking)"
+            },
+            {
+              "address": "0x0d80",
+              "raw": [
+                21,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 21,
+              "cumulative_distance": 623,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0d84",
+              "raw": [
+                25,
+                1,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 25,
+              "cumulative_distance": 627,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Fuel tank at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0d88",
+              "raw": [
+                37,
+                1,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 639,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Fuel tank at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0d8c",
+              "raw": [
+                42,
+                2,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 42,
+              "cumulative_distance": 644,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Gun turret at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0d90",
+              "raw": [
+                52,
+                3,
+                0,
+                16
+              ],
+              "distance_since_checkpoint": 52,
+              "cumulative_distance": 654,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 16,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 27,
+              "world_max_x": 39,
+              "world_z": 31,
+              "meaning": "Rocket silo at fy=0x10 (player_tracking)"
+            },
+            {
+              "address": "0x0d94",
+              "raw": [
+                56,
+                3,
+                0,
+                32
+              ],
+              "distance_since_checkpoint": 56,
+              "cumulative_distance": 658,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 32,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 35,
+              "world_max_x": 47,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x20 (player_tracking)"
+            },
+            {
+              "address": "0x0d98",
+              "raw": [
+                60,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 60,
+              "cumulative_distance": 662,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0d9c",
+              "raw": [
+                64,
+                3,
+                0,
+                64
+              ],
+              "distance_since_checkpoint": 64,
+              "cumulative_distance": 666,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 64,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 51,
+              "world_max_x": 63,
+              "world_z": 25,
+              "meaning": "Rocket silo at fy=0x40 (player_tracking)"
+            },
+            {
+              "address": "0x0da0",
+              "raw": [
+                73,
+                1,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 73,
+              "cumulative_distance": 675,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Fuel tank at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0da4",
+              "raw": [
+                73,
+                3,
+                0,
+                48
+              ],
+              "distance_since_checkpoint": 73,
+              "cumulative_distance": 675,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 48,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 43,
+              "world_max_x": 55,
+              "world_z": 27,
+              "meaning": "Rocket silo at fy=0x30 (player_tracking)"
+            },
+            {
+              "address": "0x0da8",
+              "raw": [
+                73,
+                3,
+                0,
+                64
+              ],
+              "distance_since_checkpoint": 73,
+              "cumulative_distance": 675,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 64,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 51,
+              "world_max_x": 63,
+              "world_z": 25,
+              "meaning": "Rocket silo at fy=0x40 (player_tracking)"
+            },
+            {
+              "address": "0x0dac",
+              "raw": [
+                74,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 74,
+              "cumulative_distance": 676,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0db0",
+              "raw": [
+                80,
+                1,
+                0,
+                64
+              ],
+              "distance_since_checkpoint": 80,
+              "cumulative_distance": 682,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 64,
+              "meaning": "Fuel tank at fy=0x40 (min_x=52, z=24)",
+              "world_min_x": 52,
+              "world_max_x": 64,
+              "world_z": 24
+            },
+            {
+              "address": "0x0db4",
+              "raw": [
+                86,
+                2,
+                0,
+                64
+              ],
+              "distance_since_checkpoint": 86,
+              "cumulative_distance": 688,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 64,
+              "meaning": "Gun turret at fy=0x40 (min_x=52, z=24)",
+              "world_min_x": 52,
+              "world_max_x": 64,
+              "world_z": 24
+            },
+            {
+              "address": "0x0db8",
+              "raw": [
+                101,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 101,
+              "cumulative_distance": 703,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 7,
+          "start_distance": 703,
+          "length": 60,
+          "end_distance": 763,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0dbc",
+              "raw": [
+                1,
+                0,
+                3,
+                0
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 704,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 3,
+              "foreground_y": 0,
+              "meaning": "Start 3 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0dc0",
+              "raw": [
+                10,
+                3,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 10,
+              "cumulative_distance": 713,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 24,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x18 (player_tracking)"
+            },
+            {
+              "address": "0x0dc4",
+              "raw": [
+                14,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 14,
+              "cumulative_distance": 717,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0dc8",
+              "raw": [
+                16,
+                6,
+                1,
+                48
+              ],
+              "distance_since_checkpoint": 16,
+              "cumulative_distance": 719,
+              "type_id": 6,
+              "type": "OBJECT_SMALL_WALL",
+              "param_l": 1,
+              "foreground_y": 48,
+              "world_min_x": 31,
+              "world_max_x": 70,
+              "world_z": 29,
+              "meaning": "Small ground wall, length_param=1 at fy=0x30"
+            },
+            {
+              "address": "0x0dcc",
+              "raw": [
+                24,
+                1,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 24,
+              "cumulative_distance": 727,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Fuel tank at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0dd0",
+              "raw": [
+                32,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 32,
+              "cumulative_distance": 735,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0dd4",
+              "raw": [
+                37,
+                1,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 740,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Fuel tank at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0dd8",
+              "raw": [
+                41,
+                2,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 41,
+              "cumulative_distance": 744,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Gun turret at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0ddc",
+              "raw": [
+                60,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 60,
+              "cumulative_distance": 763,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 8,
+          "start_distance": 763,
+          "length": 114,
+          "end_distance": 877,
+          "ends_level": false,
+          "records": [
+            {
+              "address": "0x0de0",
+              "raw": [
+                2,
+                0,
+                2,
+                0
+              ],
+              "distance_since_checkpoint": 2,
+              "cumulative_distance": 765,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 2,
+              "foreground_y": 0,
+              "meaning": "Start 2 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0de4",
+              "raw": [
+                3,
+                2,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 3,
+              "cumulative_distance": 766,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Gun turret at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0de8",
+              "raw": [
+                13,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 776,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0dec",
+              "raw": [
+                13,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 776,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0df0",
+              "raw": [
+                16,
+                1,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 16,
+              "cumulative_distance": 779,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Fuel tank at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0df4",
+              "raw": [
+                25,
+                2,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 25,
+              "cumulative_distance": 788,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Gun turret at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0df8",
+              "raw": [
+                25,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 25,
+              "cumulative_distance": 788,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0dfc",
+              "raw": [
+                25,
+                3,
+                0,
+                40
+              ],
+              "distance_since_checkpoint": 25,
+              "cumulative_distance": 788,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 40,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 39,
+              "world_max_x": 51,
+              "world_z": 28,
+              "meaning": "Rocket silo at fy=0x28 (player_tracking)"
+            },
+            {
+              "address": "0x0e00",
+              "raw": [
+                32,
+                5,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 32,
+              "cumulative_distance": 795,
+              "type_id": 5,
+              "type": "OBJECT_LARGE_WALL",
+              "param_l": 0,
+              "foreground_y": 0,
+              "opening": {
+                "min_x": 35,
+                "max_x": 53,
+                "min_y": 48,
+                "max_y": 64,
+                "z": 41
+              },
+              "meaning": "Large solid fortress wall (top gate x:35..53, y:48..64)"
+            },
+            {
+              "address": "0x0e04",
+              "raw": [
+                35,
+                3,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 35,
+              "cumulative_distance": 798,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 24,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x18 (player_tracking)"
+            },
+            {
+              "address": "0x0e08",
+              "raw": [
+                37,
+                3,
+                0,
+                36
+              ],
+              "distance_since_checkpoint": 37,
+              "cumulative_distance": 800,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 36,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 37,
+              "world_max_x": 49,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x24 (player_tracking)"
+            },
+            {
+              "address": "0x0e0c",
+              "raw": [
+                68,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 68,
+              "cumulative_distance": 831,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0e10",
+              "raw": [
+                68,
+                0,
+                2,
+                0
+              ],
+              "distance_since_checkpoint": 68,
+              "cumulative_distance": 831,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 2,
+              "foreground_y": 0,
+              "meaning": "Start 2 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0e14",
+              "raw": [
+                83,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 83,
+              "cumulative_distance": 846,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0e18",
+              "raw": [
+                86,
+                3,
+                0,
+                36
+              ],
+              "distance_since_checkpoint": 86,
+              "cumulative_distance": 849,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 36,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 37,
+              "world_max_x": 49,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x24 (player_tracking)"
+            },
+            {
+              "address": "0x0e1c",
+              "raw": [
+                90,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 90,
+              "cumulative_distance": 853,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0e20",
+              "raw": [
+                92,
+                3,
+                0,
+                36
+              ],
+              "distance_since_checkpoint": 92,
+              "cumulative_distance": 855,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 36,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 37,
+              "world_max_x": 49,
+              "world_z": 29,
+              "meaning": "Rocket silo at fy=0x24 (player_tracking)"
+            },
+            {
+              "address": "0x0e24",
+              "raw": [
+                100,
+                1,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 100,
+              "cumulative_distance": 863,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Fuel tank at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0e28",
+              "raw": [
+                114,
+                255,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 114,
+              "cumulative_distance": 877,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 0,
+              "foreground_y": 0,
+              "is_end_of_level": false,
+              "meaning": "CHECKPOINT"
+            }
+          ]
+        },
+        {
+          "section": 9,
+          "start_distance": 877,
+          "length": 192,
+          "end_distance": 1069,
+          "ends_level": true,
+          "records": [
+            {
+              "address": "0x0e2c",
+              "raw": [
+                1,
+                0,
+                5,
+                0
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 878,
+              "type_id": 0,
+              "type": "PANEL_RUN",
+              "param_l": 5,
+              "foreground_y": 0,
+              "meaning": "Start 5 repeating fortress panel(s)"
+            },
+            {
+              "address": "0x0e30",
+              "raw": [
+                1,
+                3,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 1,
+              "cumulative_distance": 878,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 10,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 24,
+              "world_max_x": 36,
+              "world_z": 32,
+              "meaning": "Rocket silo at fy=0x0a (player_tracking)"
+            },
+            {
+              "address": "0x0e34",
+              "raw": [
+                5,
+                3,
+                0,
+                22
+              ],
+              "distance_since_checkpoint": 5,
+              "cumulative_distance": 882,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 22,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 30,
+              "world_max_x": 42,
+              "world_z": 31,
+              "meaning": "Rocket silo at fy=0x16 (player_tracking)"
+            },
+            {
+              "address": "0x0e38",
+              "raw": [
+                13,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 13,
+              "cumulative_distance": 890,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0e3c",
+              "raw": [
+                22,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 22,
+              "cumulative_distance": 899,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0e40",
+              "raw": [
+                25,
+                3,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 25,
+              "cumulative_distance": 902,
+              "type_id": 3,
+              "type": "OBJECT_SILO",
+              "param_l": 0,
+              "foreground_y": 24,
+              "silo_fire_mode": "player_tracking",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30,
+              "meaning": "Rocket silo at fy=0x18 (player_tracking)"
+            },
+            {
+              "address": "0x0e44",
+              "raw": [
+                32,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 32,
+              "cumulative_distance": 909,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0e48",
+              "raw": [
+                39,
+                1,
+                0,
+                22
+              ],
+              "distance_since_checkpoint": 39,
+              "cumulative_distance": 916,
+              "type_id": 1,
+              "type": "OBJECT_FUEL",
+              "param_l": 0,
+              "foreground_y": 22,
+              "meaning": "Fuel tank at fy=0x16 (min_x=31, z=30)",
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30
+            },
+            {
+              "address": "0x0e4c",
+              "raw": [
+                53,
+                2,
+                0,
+                10
+              ],
+              "distance_since_checkpoint": 53,
+              "cumulative_distance": 930,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 10,
+              "meaning": "Gun turret at fy=0x0a (min_x=25, z=31)",
+              "world_min_x": 25,
+              "world_max_x": 37,
+              "world_z": 31
+            },
+            {
+              "address": "0x0e50",
+              "raw": [
+                57,
+                2,
+                0,
+                26
+              ],
+              "distance_since_checkpoint": 57,
+              "cumulative_distance": 934,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 26,
+              "meaning": "Gun turret at fy=0x1a (min_x=33, z=29)",
+              "world_min_x": 33,
+              "world_max_x": 45,
+              "world_z": 29
+            },
+            {
+              "address": "0x0e54",
+              "raw": [
+                61,
+                2,
+                0,
+                24
+              ],
+              "distance_since_checkpoint": 61,
+              "cumulative_distance": 938,
+              "type_id": 2,
+              "type": "OBJECT_TURRET",
+              "param_l": 0,
+              "foreground_y": 24,
+              "meaning": "Gun turret at fy=0x18 (min_x=32, z=29)",
+              "world_min_x": 32,
+              "world_max_x": 44,
+              "world_z": 29
+            },
+            {
+              "address": "0x0e58",
+              "raw": [
+                61,
+                9,
+                0,
+                0
+              ],
+              "distance_since_checkpoint": 61,
+              "cumulative_distance": 938,
+              "type_id": 9,
+              "type": "OBJECT_FIGHTER",
+              "param_l": 0,
+              "foreground_y": 0,
+              "meaning": "Enemy fighter wave trigger"
+            },
+            {
+              "address": "0x0e5c",
+              "raw": [
+                64,
+                8,
+                0,
+                22
+              ],
+              "distance_since_checkpoint": 64,
+              "cumulative_distance": 941,
+              "type_id": 8,
+              "type": "OBJECT_BOSS",
+              "param_l": 0,
+              "foreground_y": 22,
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30,
+              "meaning": "Fortress boss target at fy=0x16"
+            },
+            {
+              "address": "0x0e60",
+              "raw": [
+                160,
+                8,
+                0,
+                22
+              ],
+              "distance_since_checkpoint": 160,
+              "cumulative_distance": 1037,
+              "type_id": 8,
+              "type": "OBJECT_BOSS",
+              "param_l": 0,
+              "foreground_y": 22,
+              "world_min_x": 31,
+              "world_max_x": 43,
+              "world_z": 30,
+              "meaning": "Fortress boss target at fy=0x16"
+            },
+            {
+              "address": "0x0e64",
+              "raw": [
+                192,
+                255,
+                1,
+                0
+              ],
+              "distance_since_checkpoint": 192,
+              "cumulative_distance": 1069,
+              "type_id": 255,
+              "type": "CHECKPOINT_OR_END",
+              "param_l": 1,
+              "foreground_y": 0,
+              "is_end_of_level": true,
+              "meaning": "END OF LEVEL"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

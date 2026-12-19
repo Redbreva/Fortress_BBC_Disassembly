@@ -1,0 +1,94 @@
+{
+  "mode": 1,
+  "notes": "Gameplay uses BBC Micro MODE 1 (4 colours, 4 pixels/byte interleaved) with CRTC R9=3 (4 scanlines per character row, leaving half of &4000-&7fff undisplayed for hidden data). Completion and high-score screens switch to MODE 7 (Teletext).",
+  "set_palette_routine": "0x2355",
+  "gameplay_palette": [
+    {
+      "logical": 0,
+      "ula_arg": "0x04",
+      "physical": 4,
+      "name": "blue",
+      "hex": "#0000ff",
+      "rgb": [
+        0,
+        0,
+        255
+      ],
+      "role": "Sky / background / transparent sprite key"
+    },
+    {
+      "logical": 1,
+      "ula_arg": "0x21",
+      "physical": 1,
+      "name": "red",
+      "hex": "#ff0000",
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "role": "Enemy accents, walls, empty fuel bar"
+    },
+    {
+      "logical": 2,
+      "ula_arg": "0x80",
+      "physical": 0,
+      "name": "black",
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "role": "Outlines, ground shadow, panel shading"
+    },
+    {
+      "logical": 3,
+      "ula_arg": "0xa7",
+      "physical": 7,
+      "name": "white",
+      "hex": "#ffffff",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "role": "Player ship, fortress highlights, full fuel bar, digits"
+    }
+  ],
+  "special_effects": {
+    "player_death_flash": "50 frames (&2bcc) randomising all 4 logical colours + Caps/Shift Lock LEDs, restoring default palette at &2c2d.",
+    "checkpoint_scroll_blank": "Sets all 4 logical colours to black at &1465 during 50-tick checkpoint scroll, restoring default palette at &149d."
+  },
+  "crtc_game_0eec": {
+    "R0": "0x3f",
+    "R1": "0x28",
+    "R2": "0x31",
+    "R3": "0x14",
+    "R4": "0x4c",
+    "R5": "0x00",
+    "R6": "0x32",
+    "R7": "0x41",
+    "R8": "0x00",
+    "R9": "0x03"
+  },
+  "crtc_completion_mode7_0ede": {
+    "R0_htotal": "0x3f",
+    "R1_hdisp": "0x28",
+    "R2_hsync": "0x33",
+    "R3_sync_w": "0x24",
+    "R4_vtotal": "0x1e",
+    "R5_vadj": "0x02",
+    "R6_vdisp": "0x19",
+    "R7_vsync": "0x1b",
+    "R8_interlace": "0x93",
+    "R9_scanlines": "0x12",
+    "R10_cursor_start": "0x01",
+    "R11_cursor_end": "0x00",
+    "R12_start_hi": "0x28",
+    "R13_start_lo": "0x00"
+  },
+  "video_ula_mode1_pixels_per_byte": 4,
+  "video_ula_mode1_bit_order": "pixel[k] = ((byte >> (7 - k)) & 1) * 2 + ((byte >> (3 - k)) & 1) for k in 0..3",
+  "video_ula_mode7_control": "0x0a"
+}

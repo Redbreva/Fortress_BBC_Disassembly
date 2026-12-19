@@ -1,0 +1,89 @@
+{
+  "title": "Fortress (BBC Micro, PACE Software, 1983)",
+  "inspired_by": "Sega Zaxxon (1982)",
+  "upstream_source": "https://www.level7.org.uk/miscellany/fortress-disassembly.txt",
+  "segments": {
+    "basic_fortress": {
+      "range": "0x1500-0x197d",
+      "bytes": 1150,
+      "sha256": "7f82c96201ad5d2e4c90a216eb7c07df8d2e339c4eb4830be87a1b776a5dbaf2",
+      "description": "BASIC loader 1 (FORTRESS, sets break handler)"
+    },
+    "basic_fortress1": {
+      "range": "0x6800-0x7847",
+      "bytes": 4168,
+      "sha256": "83355049ee99e3f4fd86e38c24153304d646fdb0cb54e6cc3bd8a5a96111e2eb",
+      "description": "BASIC loader 2 (FORTRESS1, triggers Bad Program trap)"
+    },
+    "main_game_1f90_3fff": {
+      "range": "0x1f90-0x3fff",
+      "bytes": 8304,
+      "sha256": "2870dcffa7e13a5b1972e5f96fb674ce92957d846379497174ad625b144e4417",
+      "description": "Main game engine, sprites, variables (&1f90-&3fff)"
+    },
+    "screen_hidden_4000_59ff": {
+      "range": "0x4000-0x59ff",
+      "bytes": 6656,
+      "sha256": "285a674264b6eb5828c09dbb0b0efcdc32ac38718017b45820f1ed791a1ed142",
+      "description": "Hidden-row DRAM refresh NOP cascade & screen data (&4000-&59ff)"
+    },
+    "relocated_0a00_10ff": {
+      "range": "0x0a00-0x10ff",
+      "bytes": 1792,
+      "sha256": "f6513591c1ca2e62d2f7480355372cea8bf822c15dd6158c390296268208ec84",
+      "description": "Relocated from &5a00-&60ff to &0a00-&10ff (levels, joystick, CRTC, high scores)"
+    },
+    "loader_stage1_6100_62ff": {
+      "range": "0x6100-0x62ff",
+      "bytes": 512,
+      "sha256": "7635bcf77bb2142f2e5d078e59054d981b3d5a90d6e0fa192abcdfacef2aead6",
+      "description": "Stage 1 tape stream loader"
+    },
+    "loader_stage2_7000_717f": {
+      "range": "0x7000-0x717f",
+      "bytes": 384,
+      "sha256": "fcc68e24711281dd0de1b6aac81506f75ba2ae69955757a02a99739d13392f1f",
+      "description": "Stage 2 tape stream loader"
+    },
+    "loader_stage3_6e00_6f7f": {
+      "range": "0x6e00-0x6f7f",
+      "bytes": 384,
+      "sha256": "25eab429c739be60a9d2974add4d979a7416629909b22c356e4bac6e999846c3",
+      "description": "Stage 3 tape stream loader (&6e00-&6f7f)"
+    },
+    "stream_1100_1fff": {
+      "range": "0x1100-0x1fff",
+      "bytes": 3840,
+      "sha256": "02c8106bf3323fbfb6397ace8cd8180367b5c4f748ee1959e85367e6c1226fa7",
+      "description": "Stream-loaded core engine (&1100-&1fff)"
+    }
+  },
+  "extracted_counts": {
+    "sprites": 34,
+    "level_1_sections": 10,
+    "level_2_sections": 10,
+    "level_1_objects": {
+      "OBJECT_LARGE_WALL": 1,
+      "OBJECT_FUEL": 25,
+      "OBJECT_SILO": 41,
+      "PANEL_RUN": 9,
+      "OBJECT_TURRET": 27,
+      "OBJECT_SMALL_WALL": 3,
+      "OBJECT_FIGHTER": 8,
+      "OBJECT_ELECTRIC_WALL": 2,
+      "OBJECT_BOSS": 2
+    },
+    "level_2_objects": {
+      "OBJECT_LARGE_WALL": 2,
+      "OBJECT_FUEL": 26,
+      "OBJECT_SILO": 57,
+      "PANEL_RUN": 10,
+      "OBJECT_TURRET": 31,
+      "OBJECT_SMALL_WALL": 4,
+      "OBJECT_FIGHTER": 11,
+      "OBJECT_ELECTRIC_WALL": 1,
+      "OBJECT_BOSS": 2
+    },
+    "sound_effects": 6
+  }
+}

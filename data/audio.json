@@ -1,0 +1,65 @@
+{
+  "chip": "Texas Instruments SN76489 (via BBC System VIA &FE43 / &FE4F / &FE40)",
+  "write_routine": "0x236a",
+  "volume_helper": "0x2384 (called with X = 3 - channel, A = volume 0..15; inverted to SN76489 attenuation 15-A)",
+  "frequency_helper": "0x239a (called with X = 3 - channel, A = 8-bit frequency; packed into 10-bit SN76489 tone divider)",
+  "channel_mapping": {
+    "channel_0": "Background engine rumble / death sweep volume (passed X=3)",
+    "channel_1": "Background engine / death sweep tone / explosion frequency (passed X=2)",
+    "channel_2": "Player laser / firing sweep (passed X=1)",
+    "channel_3": "Low-fuel warning beep / electric fence buzz (passed X=0)"
+  },
+  "effects": [
+    {
+      "name": "background_engine",
+      "handler": "0x2491",
+      "channel": "tone 1 + volume on 0",
+      "notes": "Continuous hum pitch controlled by 0x3f40 (default 0x11; decreases when climbing, increases when descending/out of fuel)."
+    },
+    {
+      "name": "firing",
+      "handler": "0x255a",
+      "channel": 2,
+      "cooldown_frames": 2,
+      "frequency_formula": "0x80 - firing_sound_duration",
+      "duration_step": -2,
+      "volume_decay": "Decrements every time (duration & 0x07) == 0"
+    },
+    {
+      "name": "explosion",
+      "trigger": "0x2592",
+      "handler": "0x25a7",
+      "channel": "tone 1 (X=2) + volume 0 (X=3)",
+      "initial_frequency": 15,
+      "initial_volume": 15,
+      "initial_cooldown": 3,
+      "notes": "Sweeps frequency down by 1 per tick; once < 0, reduces volume by 3 per tick until silent."
+    },
+    {
+      "name": "low_fuel_warning",
+      "trigger": "0x2a1e",
+      "handler": "0x24b8",
+      "channel": 3,
+      "frequency": 20,
+      "initial_duration": 15,
+      "cooldown_frames": 3,
+      "notes": "Triggered in update_fuel when player_fuel <= 0x10 and (drain_cooldown & 1) == 0."
+    },
+    {
+      "name": "death_sweep",
+      "handler": "0x24db",
+      "channel": "tone 1 (X=2) + volume 0 (X=3)",
+      "cooldown_frames": 3,
+      "notes": "Increments frequency by 1 per tick while fading volume every 4th tick."
+    },
+    {
+      "name": "electric_fence",
+      "handler": "0x2512",
+      "channel": 3,
+      "cooldown_frames": 3,
+      "delta_flip_cooldown": 10,
+      "delta_xor": "0xfe (alternates +delta / -delta)",
+      "notes": "Warbling buzz while electric force-field wall is active."
+    }
+  ]
+}
